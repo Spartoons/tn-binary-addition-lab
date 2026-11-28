@@ -4,9 +4,9 @@
 [![Solutions In Colab](https://img.shields.io/badge/Solutions-Open%20in%20Colab-blue?logo=googlecolab)](https://colab.research.google.com/github/Spartoons/tn-binary-addition-lab/blob/main/Binary_Addition_TN_Solutions.ipynb)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
-> **90-minute hands-on coding lab** from the **[CVC Tensor Networks Workshop](https://qml.cvc.uab.es/tn-workshop/) (Day 1, Dec 1, 2026)** — implementing binary addition as a Tensor Network, contraction-order ("bubbling") benchmarks, a 32-weight differentiable adder vs. an MLP, and a **Rank-1 MPS MNIST classifier vs. a 2D CNN**, all in pure NumPy.
+> **90-minute hands-on coding lab** from the **[CVC Tensor Networks Workshop](https://qml.cvc.uab.es/tn-workshop/) (Day 1, Dec 1, 2026)**, implementing binary addition as a Tensor Network, contraction-order ("bubbling") benchmarks, a 32-weight differentiable adder vs. an MLP, and a **Rank-1 MPS MNIST classifier vs. a 2D CNN**, all in pure NumPy.
 
-Created by **Aran Oliveras** ([QML Group, Computer Vision Center — UAB](https://qml.cvc.uab.es/)), inspired by Prof. Tomotoshi Nishino's lecture at the European Tensor Networks School (Isaac Newton Institute, Cambridge).
+Created by **Aran Oliveras** ([QML Group, Computer Vision Center](https://qml.cvc.uab.es/)), inspired by Prof. Tomotoshi Nishino's lecture at the European Tensor Networks School (Isaac Newton Institute, Cambridge).
 
 ---
 
